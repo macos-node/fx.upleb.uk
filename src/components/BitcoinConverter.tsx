@@ -14,13 +14,13 @@ const NB_UPLOAD_URL = 'https://nostr.build/api/v2/nip96/upload';
 
 // Site-wide reference relays. fx is a client-only Bitcoin converter — these
 // are shown purely for cross-suite status visibility, not for reads/writes.
-const REFERENCE_RELAYS = ['wss://relay.fizx.uk', 'wss://git.upleb.uk'] as const;
+const REFERENCE_RELAYS = ['wss://relay.nfunc.xyz', 'wss://git.upleb.uk'] as const;
 
 // Broad-reach kind:1 publish targets for the "Share to Nostr" button. fizx
 // is the upleb-suite primary; nos.lol + primal + damus give general reach.
 // git.upleb.uk is excluded because it's GRASP-only (kind 30617/1617/etc.).
 const SHARE_RELAYS = [
-  'wss://relay.fizx.uk',
+  'wss://relay.nfunc.xyz',
   'wss://nos.lol',
   'wss://relay.primal.net',
   'wss://relay.damus.io',
@@ -138,7 +138,7 @@ function useUserProfile(pubkey: string | null) {
   useEffect(() => {
     if (!pubkey) { setProfile(null); return; }
     setProfile(null);
-    const relays = ['wss://relay.fizx.uk', 'wss://nos.lol'];
+    const relays = ['wss://relay.nfunc.xyz', 'wss://nos.lol'];
     const sockets: WebSocket[] = [];
     let latestTs = 0;
     relays.forEach(url => {
