@@ -39,4 +39,4 @@ Server addresses and the nginx / SSL / DNS notes for the wider deployment live i
 
 ---
 
-_Sister repo on the other side: <https://github.com/adjmx/fx.fizx.uk>_
+_Archived sister repo: <https://github.com/adjmx/fx.fizx.uk>_
